@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yabc"
+version = "0.0.0.0.1"
+description = "Yet Another Binary Code — because binary was apparently too easy."
+requires-python = ">=3.7"
+
+[project.scripts]
+yabc = "yabc:main"
