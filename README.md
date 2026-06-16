@@ -12,43 +12,22 @@ YABC is a binary encoding format that transforms ordinary bits into unnecessaril
 
 ## Features
 
-- Supports binary data ✅
-- Makes debugging harder ✅
-- Introduces avoidable complexity ✅
-- Solves no known problem ✅
+- Supports binary data 
+- Makes debugging harder 
+- Introduces avoidable complexity 
+- Solves no known problem 
 
 ---
 
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/yabc.git
+git clone https://github.com/naufal-majid/yabc.git
 cd yabc
 pip install .
 ```
 
-That's it. You have now installed something you didn't need.
-
----
-
-## Usage
-
-```bash
-# Encode
-yabc encode "Hello"
-
-# Decode
-yabc decode "NYNNYNNN..."
-```
-
-Typical workflow:
-
-```
-you         → yabc encode "Hello"    → NYNNYNNNNYYNNYNYNYYNYYYYN...
-your friend → yabc decode "NYNN..."  → Hello
-your friend → "why"
-you         → "why not"
-```
+That's it. You have now installed something you didn't need, congrats.
 
 ---
 
@@ -77,23 +56,43 @@ So every bit becomes a letter. Every byte becomes eight letters nobody asked for
 
 ---
 
+## Usage
+
+```bash
+# Encode
+yabc encode "Hello"
+
+# Decode
+yabc decode "NYNNYNNNNYYNNYNYNYYNYYNNNYYNYYNNNYYNYYYY"
+```
+
+Typical workflow:
+
+```
+you         → yabc encode "Hello"    → NYNNYNNNNYYNNYNYNYYNYYNNNYYNYYNNNYYNYYYY
+you         → yabc decode "NYNNYNNNNYYNNYNYNYYNYYNNNYYNYYNNNYYNYYYY"  → Hello
+your friend → "why"
+you         → "why not"
+```
+
+---
+
+
 ## Design Goals
 
-| Goal                   | Status |
-|------------------------|--------|
-| Fast                   | ❌     |
-| Efficient              | ❌     |
-| Easy to understand     | ❌     |
-| Funny                  | ✅     |
-| Technically functional | ✅     |
+| Goal                   | Status       |
+|------------------------|--------------|
+| Fast                   | nah          |
+| Efficient              | nah          |
+| Easy to understand     | nah          |
+| Funny                  | I guess      |
+| Technically functional | Of course    |
 
 ---
 
 ## Why?
 
-People kept asking: *"Why?"*
-
-This project was created to answer: *"Why not?"*
+Because
 
 ---
 
@@ -126,7 +125,7 @@ No.
 Also no.
 
 **Is this a serious project?**
-Unfortunately, yes.
+Unfortunately, yes. It's even in my portfolio.
 
 **Should I use this in production?**
 Please don't.
@@ -135,7 +134,7 @@ Please don't.
 
 ## Roadmap
 
-- [x] Make binary harder
+- [Y] Make binary harder
 - [ ] Make binary even harder
 - [ ] Understand why this was made
 - [ ] Regret everything
@@ -151,3 +150,4 @@ Feel free to contribute. Just know that you are making a conscious choice to do 
 ## License
 
 Do whatever you want. This project has enough problems already.
+If someone has already done this, I'm terribly sorry
